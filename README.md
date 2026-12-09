@@ -43,9 +43,9 @@ Resultado obtenido: cero errores y cero advertencias.
 
 ## Decisiones técnicas
 
-1. **HTML semántico:** [Explica por qué separaste header, main y footer].
+1. **HTML semántico:** [diseño secmentado].
 
-2. **Flexbox y Grid:** [Explica por qué utilizaste Flexbox en la navegación y Grid en las secciones de contenido].
+2. **Flexbox y Grid:** [por practisidad].
 
 3. **Interacciones sin JavaScript:** [Explica cómo funcionan details, summary y los enlaces internos].
 
