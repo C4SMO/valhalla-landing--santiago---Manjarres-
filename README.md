@@ -13,7 +13,7 @@ Landing page de una empresa dedicada a la auditoría de software, desarrollada m
 ## Enlaces
 
 - **Repositorio:** https://github.com/C4SMO/valhalla-landing--santiago---Manjarres-
-- **GitHub Pages:** [Insertar enlace después de publicar]
+- **GitHub Pages:** [https://c4smo.github.io/valhalla-landing--santiago---Manjarres-/?utm_source=chatgpt.com]
 
 ## Tecnologías utilizadas
 
